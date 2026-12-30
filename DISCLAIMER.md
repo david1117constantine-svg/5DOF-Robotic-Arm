@@ -1,0 +1,3 @@
+# DISCLAIMER
+
+This 5DOF robotic arm project—including its firmware, CAD/printed parts, and custom PCB—is provided "as is," without warranty of any kind. The arm has never been fully built or tested end-to-end, and the electronics and PCB design have not been fully validated (for example, the inverse kinematics solver is still unrefined). Motorized joints, strain wave gearboxes, and 12V power supplies carry pinch, impact, and electrical hazards; build, modify, and operate it at your own risk, and verify all schematics, footprints, and third-party components (such as the MakerWorld gearbox) before assembling.
