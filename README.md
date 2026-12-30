@@ -1,6 +1,7 @@
 # 5DOF-Robotic-Arm
 
-### PLEASE REVIEW [DISCLAIMER.md](DISCLAIMER.md) BEFORE ATTEMPTING TO REPLICATE THIS PROJECT
+> [!CAUTION]
+PLEASE REVIEW [DISCLAIMER.md](DISCLAIMER.md) BEFORE ATTEMPTING TO REPLICATE THIS PROJECT
 
 This repository is for my very first Hack Club Blueprint Grant Submission, along with anyone else who wants to watch my progress and build their own 5DOF robot arm.
 
